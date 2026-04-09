@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+Makefile
+compile_commands.json
+html/
+*.user
+*.swp
